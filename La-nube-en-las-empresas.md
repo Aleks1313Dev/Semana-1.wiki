@@ -15,6 +15,11 @@ Definición VPN: es una tecnología de red de ordenadores que permite una extens
 
 Definición de Interfaz: se utiliza en informática para nombrar a la conexión funcional entre dos sistemas, programas, dispositivos o componentes de cualquier tipo, que proporciona una comunicación de distintos niveles, permitiendo el intercambio de información. Esto es un ejemplo de la realidad virtual.
 
+Definición de nube: La computación en la nube, conocida también como servicios en la nube, informática en la nube, nube de cómputo, nube de conceptos o  simplemente  «la  nube»,  es  un  paradigma  que  permite  ofrecer  servicios  de computación a través de una red, que usualmente es Internet. 
+
+Definición de Bot: es un programa informático que efectúa automáticamente tareas repetitivas a través de Internet, cuya realización por parte de una persona sería imposible o muy tediosa.
+
+Definición de código: es un conjunto de líneas de texto con los pasos que debe seguir la computadora para ejecutar un programa. El código fuente de un programa está escrito por un programador en algún lenguaje de programación, pero en este primer estado no es directamente ejecutable por la computadora, sino que debe ser traducido a otro lenguaje o código binario; así será más fácil para la máquina interpretarlo (lenguaje máquina o código objeto que sí pueda ser ejecutado por el hardware de la computadora). Para esta traducción se usan los llamados compiladores, ensambladores, intérpretes y otros sistemas de traducción. 
 
 Usos del cloud computing en las empresas
 Lo primero que tenemos que hacer es seleccionar el tipo de cloud computing que más nos interesa. Una vez implementado en la empresa, utilizarlo abarca mucho más que mejorar la gestión del mantenimiento de servicios y equipos tecnológicos, ya que que se tiene acceso a nuevos softwares que ayudan a facilitar los procesos internos y a compartir recursos informáticos de forma rápida y dinámica. Entre las principales formas de usar el cloud computing en las empresas encontramos:
